@@ -1,0 +1,10 @@
+.venv/
+.state/
+.env*
+__pycache__/
+*.sqlite*
+*.log
+*.csv
+.DS_Store
+dist/
+.ruff_cache/
